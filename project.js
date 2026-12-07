@@ -9,8 +9,8 @@ const projects = {
         eyebrow: "Kort introduksjon",
         title: "En returprosess involverte hele organisasjonen",
         text: "Prosessen involverte kunder, selgere, servicesentre, transport, lager og returmedarbeidere. Målet var å forbedre det digitale grensesnittet og skape en mer effektiv og transparent tjeneste på tvers av hele organisasjonen.",
-        image: "assets/cases/retur-portal-overview.png",
-        imageAlt: "Returportalens digitale grensesnitt"
+        image: "assets/cases/retur-service-map.png",
+        imageAlt: "Tjenestekart for Returportalen"
       },
       {
         eyebrow: "Utfordringen",
