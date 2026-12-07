@@ -116,7 +116,7 @@ body {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: contain;
-  background: #e9e9e7;
+  background: #ffffff;
   transition: filter 220ms ease, transform 220ms ease;
 }
 
