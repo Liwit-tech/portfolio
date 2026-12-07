@@ -120,6 +120,10 @@ body {
   transition: filter 220ms ease, transform 220ms ease;
 }
 
+.project-card.thumbnail-fill img {
+  object-fit: cover;
+}
+
 .project-card span {
   display: block;
   margin-top: 14px;
