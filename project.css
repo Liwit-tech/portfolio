@@ -295,6 +295,15 @@ body {
   font-size: 14px;
 }
 
+.project-footer .linkedin-link {
+  display: inline-block;
+  margin-top: 12px;
+  color: #fff;
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
 @media (max-width: 720px) {
   .project-header {
     min-height: 72px;
