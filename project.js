@@ -112,6 +112,70 @@ const projects = {
       }
     ]
   },
+  "innovasjonsplattform": {
+    title: "Innovasjonsplattform",
+    kicker: "Produktplattform og mikrofrontends",
+    summary: "Fra eksisterende designsystem til et felles shell for raskere produktutvikling og testing av nye kundeopplevelser.",
+    tags: ["UX Design Lead", "Mikrofrontends", "KI", "Produktutforskning"],
+    sections: [
+      {
+        eyebrow: "Utfordringen",
+        title: "Systemet måtte fungere i reelle tjenester",
+        text: "Etter at det nye designsystemet var på plass oppsto en ny utfordring: Hvordan kunne systemet valideres i reelle tjenester, og hvordan kunne ideer utforskes uten å bygge komplette løsninger først?",
+        bullets: [
+          "Hvordan validere at systemet faktisk fungerte i reelle tjenester",
+          "Hvordan redusere tiden mellom idé og testbar løsning",
+          "Hvordan utforske nye brukeropplevelser uten å bygge komplette løsninger først",
+          "Hvordan støtte stadig flere mikrofrontends i ett felles miljø"
+        ],
+        image: "assets/cases/innovasjonsplattform-shell.png",
+        imageAlt: "Felles produktmiljø og brukeradministrasjon"
+      },
+      {
+        eyebrow: "Målet",
+        title: "Bruke designsystemet som fundament",
+        text: "Målet var å migrere eksisterende selvbetjeningstjenester, gjøre utvikling og testing raskere, gjenbruke på tvers av merkevarer og integrere mikrofrontends i ett felles shell.",
+        bullets: [
+          "Migrering av eksisterende selvbetjeningstjenester",
+          "Hurtigere utvikling og testing",
+          "Gjenbruk på tvers av merkevarer",
+          "Utforskning av nye kundeopplevelser",
+          "Integrasjon av mikrofrontends i ett felles shell"
+        ],
+        image: "assets/cases/innovasjonsplattform-exploration.png",
+        imageAlt: "Utforsking av nye produkter og kundeopplevelser"
+      },
+      {
+        eyebrow: "Min rolle",
+        title: "UX-ledelse for å gjøre systemet aktivt",
+        text: "Som UX Design Lead tok jeg initiativ til å bruke designsystemet som en aktiv produktplattform.",
+        bullets: [
+          "Flyttet eksisterende selvbetjeningstjenester inn i det nye systemet",
+          "Etablerte et felles shell for digitale tjenester",
+          "Brukte KI og prompting til å utforske nye strukturer og navigasjonsmønstre",
+          "Gjorde det mulig å teste mikrofrontends i en realistisk kontekst",
+          "Knyttet løsningene mot ekte data fra DSP",
+          "Utforsket produktvisning, ordreflyt og checkout"
+        ],
+        image: "assets/cases/innovasjonsplattform-projects.png",
+        imageAlt: "Prosjektoversikt i den nye produktplattformen"
+      },
+      {
+        eyebrow: "Resultatet",
+        title: "Raskere utforskning og mindre kontekstbytte",
+        text: "Det nye shellet og designsystemet gjorde det mulig å flytte mindre forbedringer ut av utviklingskoen, validere konsepter før utviklingsressurser ble involvert og redusere kontekstbyttet for utviklerne.",
+        bullets: [
+          "Flytte mindre UX-forbedringer ut av utviklingskoen",
+          "Validere konsepter før utviklingsressurser ble involvert",
+          "Redusere kontekstbytte for utviklerne",
+          "La utviklere fokusere på komplekse forretningskritiske oppgaver",
+          "Øke hastigheten på utforsking og iterasjon"
+        ],
+        image: "assets/cases/innovasjonsplattform-result.png",
+        imageAlt: "Resultatoversikt og produktvisualisering"
+      }
+    ]
+  },
   "byggportal": {
     title: "Montimera kundereise",
     kicker: "UX Design Lead",
@@ -275,8 +339,8 @@ if (!project) {
     tagContainer.appendChild(element);
   });
 
-  if (["returportalen", "multibrand-designsystem", "byggportal"].includes(slug)) {
-    const caseOrder = ["returportalen", "multibrand-designsystem", "byggportal"];
+  if (["returportalen", "multibrand-designsystem", "innovasjonsplattform", "byggportal"].includes(slug)) {
+    const caseOrder = ["returportalen", "multibrand-designsystem", "innovasjonsplattform", "byggportal"];
     const currentIndex = caseOrder.indexOf(slug);
     const nextSlug = caseOrder[(currentIndex + 1) % caseOrder.length];
     const nextProject = projects[nextSlug];
