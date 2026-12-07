@@ -128,7 +128,7 @@ const projects = {
           "Hvordan utforske nye brukeropplevelser uten å bygge komplette løsninger først",
           "Hvordan støtte stadig flere mikrofrontends i ett felles miljø"
         ],
-        image: "assets/cases/innovasjonsplattform-shell.png",
+        image: "assets/cases/innovasjonsplattform-prosjekter.png",
         imageAlt: "Felles produktmiljø og brukeradministrasjon"
       },
       {
@@ -142,7 +142,7 @@ const projects = {
           "Utforskning av nye kundeopplevelser",
           "Integrasjon av mikrofrontends i ett felles shell"
         ],
-        image: "assets/cases/innovasjonsplattform-exploration.png",
+        image: "assets/cases/innovasjonsplattform-produkter.png",
         imageAlt: "Utforsking av nye produkter og kundeopplevelser"
       },
       {
@@ -157,7 +157,7 @@ const projects = {
           "Knyttet løsningene mot ekte data fra DSP",
           "Utforsket produktvisning, ordreflyt og checkout"
         ],
-        image: "assets/cases/innovasjonsplattform-projects.png",
+        image: "assets/cases/innovasjonsplattform-prosjekter.png",
         imageAlt: "Prosjektoversikt i den nye produktplattformen"
       },
       {
@@ -171,7 +171,7 @@ const projects = {
           "La utviklere fokusere på komplekse forretningskritiske oppgaver",
           "Øke hastigheten på utforsking og iterasjon"
         ],
-        image: "assets/cases/innovasjonsplattform-result.png",
+        image: "assets/cases/innovasjonsplattform-produkter.png",
         imageAlt: "Resultatoversikt og produktvisualisering"
       }
     ]
