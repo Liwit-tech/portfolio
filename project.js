@@ -76,7 +76,7 @@ const projects = {
           "KI måtte tolke visuelle mønstre fremfor eksplisitte regler",
           "Agentbaserte arbeidsflyter hadde begrenset støtte"
         ],
-        image: "assets/cases/designsystem-admin-ui.png",
+        image: "assets/cases/multibrand-primitives.png",
         imageAlt: "Administrasjon av semantiske designsystemvalg"
       },
       {
@@ -100,15 +100,15 @@ const projects = {
           "Semantiske valg eksponert i en administrasjonsvisning",
           "Konsept til fungerende løsning"
         ],
-        image: "assets/cases/designsystem-workflow-ui.png",
+        image: "assets/cases/multibrand-semantic.png",
         imageAlt: "Multibrand visning i designsystemet"
       },
       {
         eyebrow: "Innovasjonsplattform",
         title: "Fra designsystem til shell for produktutvikling",
         text: "Etter at systemet var på plass ble det brukt som fundament for migrering av selvbetjeningstjenester, raskere test av konsepter og gjenbruk på tvers av merkevarer.",
-        image: "assets/cases/byggportal-project-ui.png",
-        imageAlt: "Felles interface for digitale tjenester"
+        image: "assets/cases/multibrand-components.png",
+        imageAlt: "Designsystemkomponenter"
       }
     ]
   },
