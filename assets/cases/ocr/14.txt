@@ -1,0 +1,11 @@
+Málet
+Bruke det ye designsystemet som
+fundament for:
+• Migrering av eksisterende
+selvbetjeningstjenester
+• Hurtigere utvikling og testing
+• Gienbruk pa tvers av merkevarer
+• Utforsking av nye
+kundeopplevelser
+• Integrasion av microfrontends i ett
+felles shell

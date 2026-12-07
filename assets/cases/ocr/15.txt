@@ -1,0 +1,43 @@
+88
+SG
+Optimera
+Dahl
+WV§ Faamann
+Optimera ^
+Rolamanna
+ekter
+<t over dine prosjekter. Har du t
+red bruk av nectrekksmenven.
+verst i hoyre horne pà siden).
+Aktive
+Arkiverte
+Prosiekt
+O sak her
+Mer
+• Prosiekt
+• 4500 Sar
+^ 2319 Innland
+• 6005 Midt
+1234? Nord
+0 1611 Teet Krictioneond
+Lev adr.
+Agderveien, 4501 MAI
+Hamarveien 2210 H
+Alesundveien, 6005 Al
+Nordveien 8100 MISI
+Min rolle
+Som UX Design Lead tok jeg initiativ til & bruke
+designsystemet som en aktiv produktolattform.
+Jeg:
+• Flyttet eksisterende selvbetjeningstjenester inn i det
+nve svstemet
+• Etablerte et felles shell for digitale tjenester
+• Brukte Kl og prompting til & utforske nye strukturer og
+navigasjonsmonstre
+• Gorde det mulig à teste microfrontends i en realistisk
+kontekst
+• Knvttet losningene mot ekte data fra DSP for à kunne
+evaluere faktiske brukeropplevelser
+• Utforsket nve konsepter innen produktvisning, ordreflyt
+og checkout uten & mätte bygge komplette
+applikasioner forst

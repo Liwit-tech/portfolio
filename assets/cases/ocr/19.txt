@@ -1,0 +1,22 @@
+INNSIKT
+Problemet var ikke handlekurven
+Da vi begynte & kartlegge vareveiene oppdaget vi at handlekurven bare var
+stedet hvor problemet ble synlig
+Den underliggende utfordringen var en kompleks logistikkmodell hvor
+tilgiengeligheten var forskiellia avengig av:
+• geografi
+• varenus
+torsvninasmodel
+• 'everinasmuldheter
+For samme produkt kunne en kunde i Bergen fa varen levert hiem mens en kunde
+i Oslo bare kunne hente den i enkelte varehus
+Da vi gjorde tilgiengeligheten tydeligere gennom kjopsreisen oppdaget vi et nytt
+Sakemotoren prioriterte feil produkter
+Mande B2B-kunder fikk op produkter som:
+• hadde lang leverinastid
+• var bestillinasvarer
+• kun var tilaiengelige giennom snesielle vareveier
+Disse produktene ble ofte vist overst i sok og megasearch, selv om de ikke var de
+most relavants nraduktone kunden faktick kunne f8 lovert
+Resultatet var at kundene la produkter i handlekurven som de edentlia ikke
+onsket 3 kiope nar de forstod leveringstiden eller begrensningene

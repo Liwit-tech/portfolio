@@ -1,0 +1,13 @@
+UTFORDRINGEN
+Vi ble bedt om à redusere frafall i
+handlekurven
+Analyse av kjopstrakten viste betydelig drop-off sent i kjopsreisen, og hypotesen var derfor
+at problemet I& i handlekurven eller checkout.
+Giennom innsiktsarbeidet oppdaget vi at utfordringen egentliq lä i en kompleks
+logistikkmodell.
+For samme produkt kunne tilgiengeligheten variere betvdelig:
+• En kunde i Bergen kunne f& varen levert hiem.
+• En kunde i Oslo kunne bare hente den i enkelte varehus.
+• Tilgjengelighet var avengig av lager, region, varetype og leveringsmodell.
+• B2B kundene endte ofte med bestillingsvarer noe som forte til lenge leveringstid
+Kundene fikk derfor ikke den informasionen de trengte tidlig nok i kjopsreisen.

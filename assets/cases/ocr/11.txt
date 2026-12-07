@@ -1,0 +1,11 @@
+Mitt bidrag
+• Definerte systemarkitektur, tokens og
+komponentmodell
+• Brukte KI som designpartner giennom omfattende
+prompting og iterasion
+• Utviklet visning for administrasjon av semantiske
+tokens
+• Gorde designsystemet anvendelig for bade mennesker
+od agenter
+• Ledet arbeidet fra konsept til fungerende losing
+"C register•

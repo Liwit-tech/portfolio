@@ -1,0 +1,20 @@
+LOSNINGEN
+Fra registeringsskjema til en helhetlig returtjeneste
+Den ye losingen ga kundene ett sted for bade registering og oppfolging av returer.
+For kunden
+For returmedarbeiderne
+• Digital registering av retur
+• Oversikt over pägäende og tidligere saker
+• Status giennom returprosessen
+• Estimerte returgebyrer
+• Forklaring og bildedokumentasjon ved avvik
+• Bedre forstaelse av hvorfor en retur eventuelt
+ble avvist
+• Digital godkenning og avvisning
+• Registering og dokumentasion av avvik
+• Kontroll og videresending mellom lokasjoner
+• Informasion som kunne oppdateres direkte i
+kundens portal
+Returinformasion ble ogsa gjort tilgjengelig for salgsapparatet i Salesforce,
+slik at ansatte kunne ta oversikt over registrerte returer o status uten den
+samme manuelle oopfolgingen

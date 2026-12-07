@@ -1,0 +1,11 @@
+Resultatet
+Det nye shellet og designsystemet giorde det mulig a:
+• Flytte mindre UX-forbedringer ut av utviklingskoen
+• Validere konsepter for utviklingsressurser ble involvert
+• Redusere kontekstbvtte for utviklerne
+• La utviklere fokusere pa komplekse forretningskritiske
+oppgaver
+• Oke hastigheten p§ utforsking og iterasjon
+alturer
+D. 01059 Hutto Fiollre
+ekture

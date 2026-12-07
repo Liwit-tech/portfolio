@@ -1,0 +1,24 @@
+8g
+Mine brukere
+HEIMSTAD BYGG AS
+ALIE BRUKERF
+Cal brahore
+Utfordringen
+Eh HEIMSTAD BYGG AS
+Logg ut
+• ALti
+• Kan handle pà nett
+• ALtiv
+Etter at det ye designsystemet
+var pa plass, oppsto en ny
+utfordring:
+• Hvordan validere at systemet
+faktisk fungerte i reelle
+tienester?
+• Hvordan redusere tiden mellom
+idé og testbar losning?
+• Hvordan utforske nve
+brukeropplevelser uten & bygge
+komplette losninger forst?
+• Hvordan skape ett milio for
+stadig flere microfrontends?

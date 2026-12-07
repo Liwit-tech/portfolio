@@ -1,0 +1,11 @@
+Utfordringen
+Det eksisterende designsystemet fungerte for designere
+og utviklere, men hadde begrensninger nar
+designbeslutninger skulle forstas og brukes av KI-verktoy
+og agenter.
+• Semantiske roller var ikke tydelige nok eksponert
+• Designvalg var vanskelige & overstyre pa tvers av
+merkevarer
+• KI mätte ofte tolke visuelle monstre fremfor eksplisitte
+regler
+• Begrenset stotte for agentbaserte arbeidsflvter

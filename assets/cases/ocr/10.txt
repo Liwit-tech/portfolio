@@ -1,0 +1,8 @@
+Málet
+Skape et multibrand designsystem som:
+• fungerer for designere, utviklere og KI-agenter
+• gior designbeslutninger eksplisitte giennom semantiske
+tokens
+• muliggjor merkevaretilpasning ten kodeendringer
+• legger til rette for raskere eksperimentering g
+skalering
