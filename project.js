@@ -88,7 +88,9 @@ const projects = {
           "Merkevaretilpasning uten å endre komponentkoden",
           "Strukturerte komponenter og agentvennlige arbeidsflyter",
           "Et grunnlag for raskere prototyping og validering"
-        ]
+        ],
+        image: "assets/cases/DS-darkmode-stepper.png",
+        imageAlt: "Dark mode komponentvisning i Byggportal designsystem"
       },
       {
         eyebrow: "Mitt bidrag",
