@@ -161,6 +161,38 @@ body {
   background: var(--ink);
 }
 
+.case-bullet-groups {
+  display: grid;
+  gap: 28px;
+  margin-top: 28px;
+}
+
+.case-bullet-group h3 {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+.case-bullet-group .case-bullets {
+  margin-top: 10px;
+}
+
+.case-quote {
+  margin: 28px 0 0;
+  padding-left: 20px;
+  border-left: 3px solid var(--ink);
+  font-family: "Prata", serif;
+  font-size: 20px;
+  line-height: 1.55;
+}
+
+.case-note {
+  margin: 16px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
 .case-media {
   margin: 0;
   overflow: hidden;

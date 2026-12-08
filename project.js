@@ -1,5 +1,6 @@
 const projects = {
   "returportalen": {
+    published: false,
     title: "Returportalen",
     kicker: "UX case",
     summary: "Fra en fragmentert returprosess til en sammenhengende digital tjeneste for Brodrene Dahl.",
@@ -9,59 +10,96 @@ const projects = {
         eyebrow: "Kort introduksjon",
         title: "En returprosess involverte hele organisasjonen",
         text: "Prosessen involverte kunder, selgere, servicesentre, transport, lager og returmedarbeidere. Målet var å forbedre det digitale grensesnittet og skape en mer effektiv og transparent tjeneste på tvers av hele organisasjonen.",
-        image: "assets/cases/retur-service-map.png",
-        imageAlt: "Tjenestekart for Returportalen"
+        image: "assets/cases/slides/03.png",
+        imageAlt: "Introduksjon til Returportalen og kundeskjermen"
       },
       {
         eyebrow: "Utfordringen",
         title: "En kompleks prosess med lav digital bruk",
-        text: "Kundene opplevde returer som tidkrevende og komplisert. Mangelfull informasjon førte til mye manuelt arbeid, avklaringer og usikkerhet rundt returvilkår.",
+        text: "Kundene opplevde returprosessen som tidkrevende og komplisert, manglet oversikt over status og var usikre på returvilkår. Internt førte mangelfull informasjon til manuelt arbeid og behov for avklaringer.",
         bullets: [
           "9 prosent av returene ble registrert digitalt",
           "36 prosent av innleverte returer hadde avvik",
-          "72 dager var alderen på den eldste ubehandlede standardreturen"
+          "72 dager var alderen på den eldste ubehandlede standardreturen",
+          "Designutfordring: Gjøre retur enklere og mer forutsigbart for kunden, samtidig som datakvaliteten bedres og intern behandling effektiviseres"
         ],
-        image: "assets/cases/retur-portal-mobile.png",
-        imageAlt: "Mobilskjerm for returregistrering"
+        image: "assets/cases/slides/04.png",
+        imageAlt: "Utfordringen, nøkkeltall og mobilvisning for returregistrering"
       },
       {
         eyebrow: "Min rolle",
         title: "Fra innsikt til konsept og tverrfaglig gjennomføring",
         text: "Som UX Lead jobbet jeg med å forstå behovene til både kunder og ansatte, prioritere tiltak og forme løsningen sammen med forretning, fagrådgivere og utvikling.",
-        bullets: [
-          "Innsiktsarbeid med kunder og returmiljøet",
-          "Gjennomgang av dagens løsning og kundereisen",
-          "Observasjon av returregistrering i praksis",
-          "Kartlegging av arbeidsprosesser og friksjonspunkter",
-          "UX-konsept og gjennomgang av løsningsforslag"
-        ]
+        bulletGroups: [
+          {
+            title: "Mitt bidrag",
+            items: [
+              "Innsiktsarbeid med kunder og returmiljøet",
+              "Gjennomgang av dagens løsning og kundereisen",
+              "Observasjon av returregistrering i praksis",
+              "Kartlegging av arbeidsprosesser og friksjonspunkter",
+              "UX-konsept og gjennomgang av løsningsforslag",
+              "Samarbeid med forretning, fagressurser og utvikling"
+            ]
+          },
+          {
+            title: "Tre sentrale behov",
+            items: [
+              "Enkelhet: Det måtte bli enklere å registrere riktig informasjon",
+              "Transparens: Kunden måtte kunne følge saken og forstå resultatet",
+              "Sammenheng: Informasjonen måtte følge returen gjennom hele arbeidsprosessen"
+            ]
+          }
+        ],
+        image: "assets/cases/slides/05.png",
+        imageAlt: "Arbeidsprosess, mitt bidrag og de tre sentrale behovene"
       },
       {
         eyebrow: "Løsningen",
-        title: "Én helhetlig returtjeneste",
-        text: "Den nye løsningen ga kundene ett sted for registrering og oppfølging av returer. Returinformasjonen ble også tilgjengelig for salgsapparatet i Salesforce.",
-        bullets: [
-          "Digital registrering og oversikt over pågående og tidligere saker",
-          "Status gjennom returprosessen og estimerte returgebyrer",
-          "Dokumentasjon av avvik og forklaring ved avvisning",
-          "Digital godkjenning, avvisning og videresending mellom lokasjoner"
+        title: "Fra registreringsskjema til en helhetlig returtjeneste",
+        text: "Den nye løsningen ga kundene ett sted for registrering og oppfølging av returer. Returinformasjonen ble også tilgjengelig for salgsapparatet i Salesforce, slik at ansatte kunne se registrerte returer og status uten den samme manuelle oppfølgingen.",
+        bulletGroups: [
+          {
+            title: "For kunden",
+            items: [
+              "Digital registrering av retur",
+              "Oversikt over pågående og tidligere saker",
+              "Status gjennom returprosessen",
+              "Estimerte returgebyrer",
+              "Forklaring og bildedokumentasjon ved avvik",
+              "Bedre forståelse av hvorfor en retur eventuelt ble avvist"
+            ]
+          },
+          {
+            title: "For returmedarbeiderne",
+            items: [
+              "Digital godkjenning og avvisning",
+              "Registrering og dokumentasjon av avvik",
+              "Kontroll og videresending mellom lokasjoner",
+              "Informasjon som kunne oppdateres direkte i kundens portal"
+            ]
+          }
         ],
-        image: "assets/cases/retur-salesforce-ui.png",
-        imageAlt: "Returinformasjon i Salesforce"
+        image: "assets/cases/slides/06.png",
+        imageAlt: "Returtjenesten sett fra kunden og returmedarbeiderne"
       },
       {
         eyebrow: "Effekt og læring",
         title: "Kundeopplevelsen og arbeidsprosessen måtte løses sammen",
         text: "Mye av verdien lå ikke i enkeltfunksjoner, men i å gjøre informasjon og oppgaver synlige gjennom hele returprosessen. Å gjøre det enklere for kunden gjorde det også enklere for de ansatte.",
+        quote: "Vi elsker den nye returportalen og hvor effektivt det har blitt",
         metrics: [
-          ["6 600+", "returer håndtert etter pilot og lansering"],
-          ["10,8% → 12,7%", "digital registrering av returer"]
-        ]
+          ["6 600+", "returer etter pilotstart i mai 2025 og full lansering i slutten av juni"],
+          ["10,8% → 12,7%", "kunder som registrerte returer i portalen, fra august 2024 til august 2025"]
+        ],
+        afterMetrics: "Styringsgruppematerialet viste at det fortsatt var behov for å arbeide med digital adopsjon.",
+        image: "assets/cases/slides/07.png",
+        imageAlt: "Effekt og læring fra Returportalen"
       }
     ]
   },
   "multibrand-designsystem": {
-    title: "Multibrand designsystem",
+    title: "Multibrand designsystem og KI",
     kicker: "Designsystem og KI",
     summary: "Vi gjorde designsystemet forståelig for mennesker, KI og agenter.",
     tags: ["Designsystem", "Semantiske tokens", "KI", "Multibrand"],
@@ -115,7 +153,7 @@ const projects = {
     ]
   },
   "innovasjonsplattform": {
-    title: "Innovasjonsplattform",
+    title: "Innovasjonsplattform og KI",
     kicker: "Produktplattform og mikrofrontends",
     summary: "Fra eksisterende designsystem til et felles shell for raskere produktutvikling og testing av nye kundeopplevelser.",
     tags: ["UX Design Lead", "Mikrofrontends", "KI", "Produktutforskning"],
@@ -188,8 +226,8 @@ const projects = {
         eyebrow: "Utfordringen",
         title: "Vi ble bedt om å redusere frafall i handlekurven",
         text: "Analyse av kjøpsstrakten viste betydelig drop-off sent i kjøpsreisen. Hypotesen var at problemet lå i handlekurven eller checkout.",
-        image: "assets/cases/montimera-solution-ui.png",
-        imageAlt: "Produkter og tilgjengelighet i Byggportalen"
+        image: "assets/cases/Kasse-kraning.png",
+        imageAlt: "Kassevisning fra handlekurven"
       },
       {
         eyebrow: "Innsikt",
@@ -201,8 +239,8 @@ const projects = {
           "Relevans i søk ikke ga kundene produkter de faktisk kunne kjøpe",
           "Problemet ble synlig i handlekurven, men oppstod tidligere i reisen"
         ],
-        image: "assets/cases/montimera-flow-ui.png",
-        imageAlt: "Innsikt i kundereisen og søket"
+        image: "assets/cases/Flytskjema-montimera.png",
+        imageAlt: "Flytskjema for Montimeras kundereise"
       },
       {
         eyebrow: "Løsningen",
@@ -214,8 +252,8 @@ const projects = {
           "Prioriter produkter med høy tilgjengelighet",
           "Vis produkter som må hentes eller bestilles lenger ned i søket"
         ],
-        image: "assets/cases/byggportal-project-ui.png",
-        imageAlt: "Montimeras digitale skjermflater"
+        image: "assets/cases/HenteVaren.png",
+        imageAlt: "Løsning for å hente varen"
       },
       {
         eyebrow: "Mitt bidrag",
@@ -325,7 +363,7 @@ const projects = {
 const slug = new URLSearchParams(window.location.search).get("slug");
 const project = projects[slug];
 
-if (!project) {
+if (!project || project.published === false) {
   window.location.replace("index.html");
 } else {
   document.title = `${project.title} — wirum.design`;
@@ -341,8 +379,8 @@ if (!project) {
     tagContainer.appendChild(element);
   });
 
-  if (["returportalen", "multibrand-designsystem", "innovasjonsplattform", "byggportal"].includes(slug)) {
-    const caseOrder = ["returportalen", "multibrand-designsystem", "innovasjonsplattform", "byggportal"];
+  if (["multibrand-designsystem", "innovasjonsplattform", "byggportal"].includes(slug)) {
+    const caseOrder = ["multibrand-designsystem", "innovasjonsplattform", "byggportal"];
     const currentIndex = caseOrder.indexOf(slug);
     const nextSlug = caseOrder[(currentIndex + 1) % caseOrder.length];
     const nextProject = projects[nextSlug];
@@ -390,6 +428,35 @@ if (!project) {
         copy.appendChild(bullets);
       }
 
+      if (section.bulletGroups) {
+        const groups = document.createElement("div");
+        groups.className = "case-bullet-groups";
+        section.bulletGroups.forEach(({ title, items }) => {
+          const group = document.createElement("div");
+          group.className = "case-bullet-group";
+          const heading = document.createElement("h3");
+          heading.textContent = title;
+          group.appendChild(heading);
+          const bullets = document.createElement("ul");
+          bullets.className = "case-bullets";
+          items.forEach((item) => {
+            const bullet = document.createElement("li");
+            bullet.textContent = item;
+            bullets.appendChild(bullet);
+          });
+          group.appendChild(bullets);
+          groups.appendChild(group);
+        });
+        copy.appendChild(groups);
+      }
+
+      if (section.quote) {
+        const quote = document.createElement("blockquote");
+        quote.className = "case-quote";
+        quote.textContent = `«${section.quote}»`;
+        copy.appendChild(quote);
+      }
+
       if (section.metrics) {
         const metrics = document.createElement("div");
         metrics.className = "case-metrics";
@@ -400,6 +467,13 @@ if (!project) {
           metrics.appendChild(metric);
         });
         copy.appendChild(metrics);
+      }
+
+      if (section.afterMetrics) {
+        const note = document.createElement("p");
+        note.className = "case-note";
+        note.textContent = section.afterMetrics;
+        copy.appendChild(note);
       }
 
       sectionElement.appendChild(copy);
